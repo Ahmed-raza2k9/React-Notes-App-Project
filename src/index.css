@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@media (max-width:768px) {
+    .main {
+        flex-direction: column;
+    }
+
+    .main-left,
+    .main-right {
+        width: 100%;
+    }
+
+    .main-right .cards {
+        gap: 8px;
+    }
+}
